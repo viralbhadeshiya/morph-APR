@@ -1,0 +1,52 @@
+{
+  "name": "apr-service-backend",
+  "version": "1.0.0",
+  "description": "APR Service Backend",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "jest --coverage",
+    "test:integration": "node dist/scripts/test-reimbursement-flow.js",
+    "test:integration:dev": "ts-node src/scripts/test-reimbursement-flow.ts",
+    "db:migrate": "node dist/database/migrate.js",
+    "db:seed": "node dist/database/seed.js",
+    "db:migrate:dev": "ts-node src/database/migrate.ts",
+    "db:seed:dev": "ts-node src/database/seed.ts",
+    "cron:test": "node dist/scripts/test-cron.js",
+    "cron:test:dev": "ts-node src/scripts/test-cron.ts",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "ethers": "^6.9.0",
+    "node-cron": "^3.0.3",
+    "axios": "^1.6.2",
+    "winston": "^3.11.0",
+    "joi": "^17.11.0",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.10.0",
+    "@types/node-cron": "^3.0.11",
+    "@types/pg": "^8.10.9",
+    "@types/jest": "^29.5.10",
+    "@types/supertest": "^2.0.16",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "supertest": "^6.3.3",
+    "@typescript-eslint/eslint-plugin": "^6.13.0",
+    "@typescript-eslint/parser": "^6.13.0",
+    "eslint": "^8.54.0"
+  }
+}
+
