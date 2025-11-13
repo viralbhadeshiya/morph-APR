@@ -31,9 +31,9 @@ apr_service/
 
 ## 📋 Monitored Morpho Markets (Polygon)
 
-1. **wstETH/WETH** (91.5% LLTV) - `0xb8ae474af3b91c8143303723618b31683b52e9c86566aa54c06f0bc27906bcae`
-2. **wBTC/USDC** (86% LLTV) - `0x1cfe584af3db05c7f39d60e458a87a8b2f6b5d8c6125631984ec489f1d13553b`
-3. **WPOL/USDC** (77% LLTV) - `0x7506b33817b57f686e37b87b5d4c5c93fdef4cffd21bbf9291f18b2f29ab0550`
+1. **compWETH/USDC** (~3.44% APR) - `0xd1485762dd5256b99530b6b07ab9d20c8d31b605dd5f27ad0c6dec2a18179ac6`
+2. **wstETH/WETH** (~1.78% APR) - `0xb8ae474af3b91c8143303723618b31683b52e9c86566aa54c06f0bc27906bcae`
+3. **Test Market** (~4.08% APR) - `0xb609b3e6ec3633a29fd3c48886d5f7d23d44b98bccb709f98194862f2e730e5f`
 
 ## 🚀 Quick Start
 
@@ -45,7 +45,7 @@ apr_service/
 
 **Setup:**
 
-1. **Configure environment:**
+1. **Configure environment (Recommended):**
 ```bash
 cp env.docker.example .env
 # Edit .env with your configuration
